@@ -1,4 +1,4 @@
-> Click :star:if you like the project and connect with us on [@aashuu](https://www.devdisplay.org/profile/codeaashu) for more updates. 
+> Click :star:if you like the project and connect with us on [aashuu](https://www.devdisplay.org/profile/codeaashu) for more updates. 
 
 # Data Structures and Algorithms
 
