@@ -1,4 +1,4 @@
-> Click :star:if you like the project and connect with us on [aashuu](https://www.devdisplay.org/profile/codeaashu) for more updates. 
+> Click :star:if you like the project and connect with us on [aashuu](https://www.aashuu.me/) for more updates. 
 
 # Data Structures and Algorithms
 
@@ -282,3 +282,14 @@ The implementations are primarily in JavaScript, with some examples in other lan
 |   2   | Missing element | [Source](https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/2.missingElement/missingElement.js) | [JavaScript](https://livecodes.io/?console&x=https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/2.missingElement/missingElement.js) | [Documentation](https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/2.missingElement/missingElement.md) | Easy  | Mathematical calculation |
 |   3   | Frog river one  |   [Source](https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/3.frogRiverOne/frogRiverOne.js)   |   [JavaScript](https://livecodes.io/?console&x=https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/3.frogRiverOne/frogRiverOne.js)   |   [Documentation](https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/3.frogRiverOne/frogRiverOne.md)   | Easy  |      Set operations      |
 |   4   | Count divisible | [Source](https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/4.countDivisible/countDivisible.js) | [JavaScript](https://livecodes.io/?console&x=https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/4.countDivisible/countDivisible.js) | [Documentation](https://github.com/codeaashu/datastructures-algorithms/blob/master/src/javascript/algorithms/misc/4.countDivisible/countDivisible.md) | Easy  | Mathematical calculation |
+
+
+---
+
+Cooked by aashuu ✦ (Ashutosh Kumar)<br>
+Founder of [2C Labs](https://www.2clabs.tech)
+
+I build tech businesses through SaaS products across every layer of the internet ( Web2 ▪︎ Web3 ▪︎ AI-native ▪︎ Infrastructure )
+
+Connect here:<br>
+Website [www.aashuu.me](https://www.aashuu.me) ✦  𝕏 [@warrioraashuu](https://x.com/warrioraashuu) ✦  LinkedIn [@warrioraashuu](https://www.linkedin.com/in/warrioraashuu/)
